@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+body {
+   background: #222D32;
+    font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  accent-color: #314AE7;
+  color: #ccc;
+  
+}
+
+/* Setting the grid layout */
+.app_container {
+  height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-auto-rows: 64px 64px 1fr;
+  grid-auto-columns: 220px 1fr;
+}
+
+/* Styling the top navigation. Layout done with flex */
+nav {
+  grid-column: 1 / 3;
+  display: flex;
+  padding-inline: 20px;
+  justify-content: space-between;
+ align-items: center;
+}
+
+h2 {
+  
+  font-weight: bold;
+  font-size: 30px;
+  letter-spacing: -1px;
+  
+ 
+}
+
+
+.search-box{
+  margin-left: 40rem;
+}
+
+
+
+
+
+
+/* Styling the Table */
+
+table {
+  grid-column: 1 / 3;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+ 
+}
+
+thead {
+  background-color: #222D32;
+  border-radius: 8px 8px 0px 0px;
+}
+
+thead > tr {
+  border-radius: 8px 8px 0px 0px;
+  font-weight: bold;
+  color: #ECF0F5;
+}
+
+tr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  border: 1px solid #e1e1e1;
+  margin-top: -1px;
+  color: #ECF0F5;
+}
+
+tbody tr:hover {
+  background-color: #4f5c62;
+}
+
+.first {
+  width: 32px;
+}
+
+.second {
+  min-width: 18%;
+ 
+}
+
+.third {
+  width: 24%;
+}
+
+.fourth {
+  width: 120px;
+}
+
+.fifth {
+  width: 80px;
+  
+}
+
+
+/* Making the layout responsive */
+
+@media screen and (max-width: 960px) {
+  .app_container {
+    grid-auto-columns: 1fr;
+  }
+  
+  .side-nav {
+    display: none;
+  }
+  
+  table, nav, header {
+  grid-column: 1 / 3;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .third, .fourth, .avatars, .drafts, .secondary-btn {
+    display: none;
+  }
+}
